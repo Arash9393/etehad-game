@@ -1,0 +1,10 @@
+# Godot temporary and cache files
+.import/
+.export/
+*.import
+*.gen
+*.temp
+
+# OS files
+Thumbs.db
+.DS_Store
